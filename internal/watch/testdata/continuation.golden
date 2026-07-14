@@ -1,0 +1,12 @@
+== PROMPT ==
+[Workspace: `/data/sandboxes/o-r/o-r-1`, branch: `knight/o-r-1`]
+
+Add a login page
+
+---
+
+Reminder: match the scope of changes to what is asked. After implementing, re-read every file you modified and verify the result is correct and complete.
+
+== FOLLOWUP ==
+Review your work before finishing: re-read every file you modified. Check for syntax errors, broken structure, incomplete changes, and regressions. Fix anything that is wrong or missing. Only stop when the task is fully done.
+

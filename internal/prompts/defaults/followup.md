@@ -1,0 +1,1 @@
+Review your work before finishing: re-read every file you modified. Check for syntax errors, broken structure, incomplete changes, and regressions. Fix anything that is wrong or missing. Only stop when the task is fully done.

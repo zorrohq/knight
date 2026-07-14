@@ -1,0 +1,30 @@
+== PROMPT ==
+## Working Environment
+
+You are operating in a git worktree at `/data/sandboxes/o-r/o-r-1`.
+Repository: `o/r`, base branch: `main`.
+
+## Repository Rules
+
+No AGENTS.md found. Apply general best practices.
+
+## Planning Mode
+
+You are in PLANNING MODE. Analyze the codebase and produce a detailed implementation plan.
+The plan extension handles file-write restrictions and session termination — just focus on
+exploring the code and writing a thorough plan to PLAN.md.
+
+
+## Task
+
+PLAN.md already exists with the current plan. Read it, then update it to address the user's feedback below. Call knight_plan_done when done.
+
+## Login
+
+We need a login page
+
+---
+
+Add a login page
+== FOLLOWUP ==
+
